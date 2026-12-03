@@ -1,138 +1,23 @@
 {
-  "generated_at": "2026-12-02T00:46:43.642524Z",
+  "generated_at": "2026-12-03T01:20:40.255586Z",
   "recs": [
     {
       "symbol": "LMT",
       "acao": "comprar",
-      "score": 3.73,
-      "confianca": 95,
+      "score": 2.23,
+      "confianca": 63,
       "razoes": [
         {
-          "title": "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
-          "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine?traffic_source=rss"
+          "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss"
         },
         {
-          "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss"
+          "title": "Jensen Huang jokes on stage as he surprises Nvidia conference",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss"
         },
         {
-          "title": "Yemeni government forces attack Houthi-held territory as battles spread",
-          "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss"
-        },
-        {
-          "title": "Nvidia CEO tells Congress he did nothing wrong",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss"
-        },
-        {
-          "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
-          "url": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "BRENT",
-      "acao": "comprar",
-      "score": 2.99,
-      "confianca": 85,
-      "razoes": [
-        {
-          "title": "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
-          "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine?traffic_source=rss"
-        },
-        {
-          "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss"
-        },
-        {
-          "title": "Yemeni government forces attack Houthi-held territory as battles spread",
-          "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss"
-        },
-        {
-          "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
-          "url": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "XLE",
-      "acao": "comprar",
-      "score": 2.99,
-      "confianca": 85,
-      "razoes": [
-        {
-          "title": "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
-          "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine?traffic_source=rss"
-        },
-        {
-          "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss"
-        },
-        {
-          "title": "Yemeni government forces attack Houthi-held territory as battles spread",
-          "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss"
-        },
-        {
-          "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
-          "url": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "ASML.AS",
-      "acao": "observar",
-      "score": 1.6,
-      "confianca": 45,
-      "razoes": [
-        {
-          "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
-          "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss"
-        },
-        {
-          "title": "Nvidia CEO tells Congress he did nothing wrong",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "TSM",
-      "acao": "observar",
-      "score": 1.6,
-      "confianca": 45,
-      "razoes": [
-        {
-          "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
-          "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss"
-        },
-        {
-          "title": "Nvidia CEO tells Congress he did nothing wrong",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "SOXX",
-      "acao": "observar",
-      "score": 0.85,
-      "confianca": 24,
-      "razoes": [
-        {
-          "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
-          "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss"
+          "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
+          "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -142,12 +27,84 @@
     {
       "symbol": "NVDA",
       "acao": "observar",
-      "score": 0.74,
+      "score": 1.48,
+      "confianca": 42,
+      "razoes": [
+        {
+          "title": "Jensen Huang jokes on stage as he surprises Nvidia conference",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss"
+        },
+        {
+          "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
+          "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "TSM",
+      "acao": "observar",
+      "score": 1.48,
+      "confianca": 42,
+      "razoes": [
+        {
+          "title": "Jensen Huang jokes on stage as he surprises Nvidia conference",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss"
+        },
+        {
+          "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
+          "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "ASML.AS",
+      "acao": "observar",
+      "score": 1.48,
+      "confianca": 42,
+      "razoes": [
+        {
+          "title": "Jensen Huang jokes on stage as he surprises Nvidia conference",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss"
+        },
+        {
+          "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
+          "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "BRENT",
+      "acao": "observar",
+      "score": 0.75,
       "confianca": 21,
       "razoes": [
         {
-          "title": "Nvidia CEO tells Congress he did nothing wrong",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss"
+          "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "XLE",
+      "acao": "observar",
+      "score": 0.75,
+      "confianca": 21,
+      "razoes": [
+        {
+          "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
