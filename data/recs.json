@@ -1,15 +1,27 @@
 {
-  "generated_at": "2026-12-04T14:08:56.422261Z",
+  "generated_at": "2026-12-04T22:15:22.354751Z",
   "recs": [
     {
-      "symbol": "XLE",
-      "acao": "observar",
-      "score": 0.74,
-      "confianca": 21,
+      "symbol": "LMT",
+      "acao": "comprar",
+      "score": 3.23,
+      "confianca": 92,
       "razoes": [
         {
-          "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-          "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss"
+          "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss"
+        },
+        {
+          "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
+        },
+        {
+          "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+          "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss"
+        },
+        {
+          "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+          "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -17,14 +29,22 @@
       "chg1m": 0.0
     },
     {
-      "symbol": "LMT",
-      "acao": "observar",
-      "score": 0.74,
-      "confianca": 21,
+      "symbol": "XLE",
+      "acao": "comprar",
+      "score": 2.49,
+      "confianca": 71,
       "razoes": [
         {
-          "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-          "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss"
+          "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
+        },
+        {
+          "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+          "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss"
+        },
+        {
+          "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+          "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -33,13 +53,126 @@
     },
     {
       "symbol": "BRENT",
+      "acao": "comprar",
+      "score": 2.49,
+      "confianca": 71,
+      "razoes": [
+        {
+          "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
+        },
+        {
+          "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+          "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss"
+        },
+        {
+          "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+          "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "EUROSTOXX50",
       "acao": "observar",
-      "score": 0.74,
+      "score": 0.99,
+      "confianca": 28,
+      "razoes": [
+        {
+          "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "SPY",
+      "acao": "observar",
+      "score": 0.99,
+      "confianca": 28,
+      "razoes": [
+        {
+          "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "IWM",
+      "acao": "observar",
+      "score": 0.99,
+      "confianca": 28,
+      "razoes": [
+        {
+          "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "QQQ",
+      "acao": "observar",
+      "score": 0.99,
+      "confianca": 28,
+      "razoes": [
+        {
+          "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "ASML.AS",
+      "acao": "observar",
+      "score": 0.75,
       "confianca": 21,
       "razoes": [
         {
-          "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-          "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss"
+          "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "NVDA",
+      "acao": "observar",
+      "score": 0.75,
+      "confianca": 21,
+      "razoes": [
+        {
+          "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "TSM",
+      "acao": "observar",
+      "score": 0.75,
+      "confianca": 21,
+      "razoes": [
+        {
+          "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
