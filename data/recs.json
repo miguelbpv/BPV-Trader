@@ -1,31 +1,15 @@
 {
-  "generated_at": "2026-12-04T03:49:05.134019Z",
+  "generated_at": "2026-12-04T14:08:56.422261Z",
   "recs": [
     {
-      "symbol": "LMT",
-      "acao": "comprar",
-      "score": 3.44,
-      "confianca": 95,
+      "symbol": "XLE",
+      "acao": "observar",
+      "score": 0.74,
+      "confianca": 21,
       "razoes": [
         {
-          "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
-        },
-        {
-          "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss"
-        },
-        {
-          "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
-          "url": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
-        },
-        {
-          "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss"
+          "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -33,22 +17,14 @@
       "chg1m": 0.0
     },
     {
-      "symbol": "XLE",
-      "acao": "comprar",
-      "score": 2.21,
-      "confianca": 63,
+      "symbol": "LMT",
+      "acao": "observar",
+      "score": 0.74,
+      "confianca": 21,
       "razoes": [
         {
-          "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
-        },
-        {
-          "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
-          "url": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss"
-        },
-        {
-          "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss"
+          "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -57,78 +33,13 @@
     },
     {
       "symbol": "BRENT",
-      "acao": "comprar",
-      "score": 2.21,
-      "confianca": 63,
-      "razoes": [
-        {
-          "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
-        },
-        {
-          "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
-          "url": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss"
-        },
-        {
-          "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "ASML.AS",
       "acao": "observar",
-      "score": 1.22,
-      "confianca": 34,
+      "score": 0.74,
+      "confianca": 21,
       "razoes": [
         {
-          "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "TSM",
-      "acao": "observar",
-      "score": 1.22,
-      "confianca": 34,
-      "razoes": [
-        {
-          "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "NVDA",
-      "acao": "observar",
-      "score": 1.22,
-      "confianca": 34,
-      "razoes": [
-        {
-          "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
+          "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
