@@ -1,62 +1,27 @@
 {
-  "generated_at": "2026-12-07T17:57:37.556119Z",
+  "generated_at": "2026-12-08T06:01:59.491429Z",
   "recs": [
-    {
-      "symbol": "XLE",
-      "acao": "comprar",
-      "score": 4.8,
-      "confianca": 95,
-      "razoes": [
-        {
-          "title": "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/unrwa-hopes-relationship-with-israeli-govt-improves-under-eisenkot?traffic_source=rss"
-        },
-        {
-          "title": "Iranians fear renewed attacks despite Israel’s leadership change",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss"
-        },
-        {
-          "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss"
-        },
-        {
-          "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
-          "url": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss"
-        },
-        {
-          "title": "Why has Israel’s Eisenkot not named members of his government?",
-          "url": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
     {
       "symbol": "LMT",
       "acao": "comprar",
-      "score": 4.8,
-      "confianca": 95,
+      "score": 3.19,
+      "confianca": 91,
       "razoes": [
         {
-          "title": "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/unrwa-hopes-relationship-with-israeli-govt-improves-under-eisenkot?traffic_source=rss"
+          "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss"
         },
         {
-          "title": "Iranians fear renewed attacks despite Israel’s leadership change",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss"
+          "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
         },
         {
-          "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss"
+          "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
         },
         {
-          "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
-          "url": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss"
-        },
-        {
-          "title": "Why has Israel’s Eisenkot not named members of his government?",
-          "url": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss"
+          "title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -65,29 +30,17 @@
     },
     {
       "symbol": "BRENT",
-      "acao": "comprar",
-      "score": 4.8,
-      "confianca": 95,
+      "acao": "observar",
+      "score": 1.72,
+      "confianca": 49,
       "razoes": [
         {
-          "title": "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/unrwa-hopes-relationship-with-israeli-govt-improves-under-eisenkot?traffic_source=rss"
+          "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
         },
         {
-          "title": "Iranians fear renewed attacks despite Israel’s leadership change",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss"
-        },
-        {
-          "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss"
-        },
-        {
-          "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
-          "url": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss"
-        },
-        {
-          "title": "Why has Israel’s Eisenkot not named members of his government?",
-          "url": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss"
+          "title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -95,14 +48,18 @@
       "chg1m": 0.0
     },
     {
-      "symbol": "SOXX",
+      "symbol": "XLE",
       "acao": "observar",
-      "score": 0.85,
-      "confianca": 24,
+      "score": 1.72,
+      "confianca": 49,
       "razoes": [
         {
-          "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
-          "url": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss"
+          "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
+        },
+        {
+          "title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -112,12 +69,16 @@
     {
       "symbol": "ASML.AS",
       "acao": "observar",
-      "score": 0.85,
-      "confianca": 24,
+      "score": 1.47,
+      "confianca": 42,
       "razoes": [
         {
-          "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
-          "url": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss"
+          "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss"
+        },
+        {
+          "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -127,12 +88,35 @@
     {
       "symbol": "TSM",
       "acao": "observar",
-      "score": 0.85,
-      "confianca": 24,
+      "score": 1.47,
+      "confianca": 42,
       "razoes": [
         {
-          "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
-          "url": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss"
+          "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss"
+        },
+        {
+          "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "NVDA",
+      "acao": "observar",
+      "score": 1.47,
+      "confianca": 42,
+      "razoes": [
+        {
+          "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss"
+        },
+        {
+          "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
