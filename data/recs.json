@@ -1,46 +1,31 @@
 {
-  "generated_at": "2026-12-08T17:40:50.874796Z",
+  "generated_at": "2026-12-09T03:05:10.805674Z",
   "recs": [
-    {
-      "symbol": "XLE",
-      "acao": "comprar",
-      "score": 2.35,
-      "confianca": 67,
-      "razoes": [
-        {
-          "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss"
-        },
-        {
-          "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
-          "url": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss"
-        },
-        {
-          "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
-          "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
     {
       "symbol": "LMT",
       "acao": "comprar",
-      "score": 2.35,
-      "confianca": 67,
+      "score": 4.38,
+      "confianca": 95,
       "razoes": [
         {
-          "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss"
+          "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
         },
         {
-          "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
-          "url": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss"
+          "title": "US says Iran’s economic collapse in ‘acceleration phase’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss"
         },
         {
-          "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
-          "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss"
+          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+        },
+        {
+          "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss"
+        },
+        {
+          "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -50,20 +35,59 @@
     {
       "symbol": "BRENT",
       "acao": "comprar",
-      "score": 2.35,
-      "confianca": 67,
+      "score": 3.64,
+      "confianca": 95,
       "razoes": [
         {
-          "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss"
+          "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
         },
         {
-          "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
-          "url": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss"
+          "title": "US says Iran’s economic collapse in ‘acceleration phase’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss"
         },
         {
-          "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
-          "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss"
+          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+        },
+        {
+          "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss"
+        },
+        {
+          "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "XLE",
+      "acao": "comprar",
+      "score": 3.64,
+      "confianca": 95,
+      "razoes": [
+        {
+          "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
+        },
+        {
+          "title": "US says Iran’s economic collapse in ‘acceleration phase’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss"
+        },
+        {
+          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+        },
+        {
+          "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss"
+        },
+        {
+          "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -73,27 +97,20 @@
     {
       "symbol": "ASML.AS",
       "acao": "observar",
-      "score": 0.86,
-      "confianca": 24,
+      "score": 2.15,
+      "confianca": 61,
       "razoes": [
         {
-          "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "SOXX",
-      "acao": "observar",
-      "score": 0.86,
-      "confianca": 24,
-      "razoes": [
+          "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
+        },
         {
-          "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss"
+          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+        },
+        {
+          "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -103,12 +120,54 @@
     {
       "symbol": "TSM",
       "acao": "observar",
-      "score": 0.86,
-      "confianca": 24,
+      "score": 2.15,
+      "confianca": 61,
       "razoes": [
         {
-          "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss"
+          "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
+        },
+        {
+          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+        },
+        {
+          "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "SOXX",
+      "acao": "observar",
+      "score": 1.41,
+      "confianca": 40,
+      "razoes": [
+        {
+          "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
+        },
+        {
+          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "NVDA",
+      "acao": "observar",
+      "score": 0.74,
+      "confianca": 21,
+      "razoes": [
+        {
+          "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
