@@ -1,62 +1,31 @@
 {
-  "generated_at": "2026-12-16T23:39:09.403098Z",
+  "generated_at": "2026-12-17T03:59:18.996394Z",
   "recs": [
-    {
-      "symbol": "LMT",
-      "acao": "comprar",
-      "score": 6.88,
-      "confianca": 95,
-      "razoes": [
-        {
-          "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-          "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss"
-        },
-        {
-          "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-          "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss"
-        },
-        {
-          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss"
-        },
-        {
-          "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-          "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss"
-        },
-        {
-          "title": "New York AG probes Nvidia board on CEO’s affair",
-          "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
     {
       "symbol": "XLE",
       "acao": "comprar",
-      "score": 6.39,
+      "score": 6.6,
       "confianca": 95,
       "razoes": [
         {
-          "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-          "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss"
+          "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+          "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss"
         },
         {
-          "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-          "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss"
+          "title": "Israeli attack on UN troops raises questions over Syria mission",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss"
         },
         {
-          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss"
+          "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss"
         },
         {
-          "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-          "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss"
+          "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss"
         },
         {
-          "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss"
+          "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+          "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -66,9 +35,52 @@
     {
       "symbol": "BRENT",
       "acao": "comprar",
-      "score": 6.39,
+      "score": 6.6,
       "confianca": 95,
       "razoes": [
+        {
+          "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+          "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss"
+        },
+        {
+          "title": "Israeli attack on UN troops raises questions over Syria mission",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss"
+        },
+        {
+          "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss"
+        },
+        {
+          "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss"
+        },
+        {
+          "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+          "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "LMT",
+      "acao": "comprar",
+      "score": 4.16,
+      "confianca": 95,
+      "razoes": [
+        {
+          "title": "Israeli attack on UN troops raises questions over Syria mission",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss"
+        },
+        {
+          "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss"
+        },
+        {
+          "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss"
+        },
         {
           "title": "Pentagon approves first conscientious objector discharge of the Iran war",
           "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss"
@@ -76,63 +88,6 @@
         {
           "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
           "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss"
-        },
-        {
-          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss"
-        },
-        {
-          "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-          "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss"
-        },
-        {
-          "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "ASML.AS",
-      "acao": "observar",
-      "score": 0.49,
-      "confianca": 13,
-      "razoes": [
-        {
-          "title": "New York AG probes Nvidia board on CEO’s affair",
-          "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "TSM",
-      "acao": "observar",
-      "score": 0.49,
-      "confianca": 13,
-      "razoes": [
-        {
-          "title": "New York AG probes Nvidia board on CEO’s affair",
-          "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "NVDA",
-      "acao": "observar",
-      "score": 0.49,
-      "confianca": 13,
-      "razoes": [
-        {
-          "title": "New York AG probes Nvidia board on CEO’s affair",
-          "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
