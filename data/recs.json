@@ -1,62 +1,31 @@
 {
-  "generated_at": "2026-12-17T19:28:31.619824Z",
+  "generated_at": "2026-12-18T00:03:21.783150Z",
   "recs": [
     {
       "symbol": "LMT",
       "acao": "comprar",
-      "score": 3.71,
+      "score": 3.95,
       "confianca": 95,
       "razoes": [
         {
-          "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
-          "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss"
+          "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+          "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss"
         },
         {
-          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss"
+          "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss"
         },
         {
-          "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss"
+          "title": "Iranian FM visits western Africa to build trade and security relations",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss"
         },
         {
-          "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
+          "title": "Iran attacks most tankers in single day since start of war",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
         },
-        {
-          "title": "US Air Force officer first to be discharged for opposing Iran war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "XLE",
-      "acao": "comprar",
-      "score": 2.97,
-      "confianca": 84,
-      "razoes": [
         {
           "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
           "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss"
-        },
-        {
-          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss"
-        },
-        {
-          "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss"
-        },
-        {
-          "title": "US Air Force officer first to be discharged for opposing Iran war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss"
-        },
-        {
-          "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-          "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -66,9 +35,21 @@
     {
       "symbol": "BRENT",
       "acao": "comprar",
-      "score": 2.97,
-      "confianca": 84,
+      "score": 3.2,
+      "confianca": 91,
       "razoes": [
+        {
+          "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+          "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss"
+        },
+        {
+          "title": "Iranian FM visits western Africa to build trade and security relations",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss"
+        },
+        {
+          "title": "Iran attacks most tankers in single day since start of war",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
+        },
         {
           "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
           "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss"
@@ -76,18 +57,6 @@
         {
           "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss"
-        },
-        {
-          "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss"
-        },
-        {
-          "title": "US Air Force officer first to be discharged for opposing Iran war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss"
-        },
-        {
-          "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-          "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -95,14 +64,30 @@
       "chg1m": 0.0
     },
     {
-      "symbol": "NVDA",
-      "acao": "observar",
-      "score": 0.74,
-      "confianca": 21,
+      "symbol": "XLE",
+      "acao": "comprar",
+      "score": 3.2,
+      "confianca": 91,
       "razoes": [
         {
-          "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
+          "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+          "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss"
+        },
+        {
+          "title": "Iranian FM visits western Africa to build trade and security relations",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss"
+        },
+        {
+          "title": "Iran attacks most tankers in single day since start of war",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
+        },
+        {
+          "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+          "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss"
+        },
+        {
+          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -116,8 +101,8 @@
       "confianca": 21,
       "razoes": [
         {
-          "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
+          "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -131,8 +116,23 @@
       "confianca": 21,
       "razoes": [
         {
-          "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
+          "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "NVDA",
+      "acao": "observar",
+      "score": 0.74,
+      "confianca": 21,
+      "razoes": [
+        {
+          "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
