@@ -1,54 +1,15 @@
 {
-  "generated_at": "2026-12-24T01:01:02.737333Z",
+  "generated_at": "2026-12-24T09:40:19.559984Z",
   "recs": [
     {
-      "symbol": "XLE",
-      "acao": "comprar",
-      "score": 3.32,
-      "confianca": 94,
-      "razoes": [
-        {
-          "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
-        },
-        {
-          "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-          "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss"
-        },
-        {
-          "title": "Is Iran’s influence in the Middle East waning?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss"
-        },
-        {
-          "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
       "symbol": "BRENT",
-      "acao": "comprar",
-      "score": 3.32,
-      "confianca": 94,
+      "acao": "observar",
+      "score": 0.49,
+      "confianca": 13,
       "razoes": [
         {
-          "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
-        },
-        {
-          "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-          "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss"
-        },
-        {
-          "title": "Is Iran’s influence in the Middle East waning?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss"
-        },
-        {
-          "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
+          "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -57,21 +18,28 @@
     },
     {
       "symbol": "LMT",
-      "acao": "comprar",
-      "score": 2.23,
-      "confianca": 63,
+      "acao": "observar",
+      "score": 0.49,
+      "confianca": 13,
       "razoes": [
         {
-          "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
-        },
+          "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "XLE",
+      "acao": "observar",
+      "score": 0.49,
+      "confianca": 13,
+      "razoes": [
         {
-          "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-          "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss"
-        },
-        {
-          "title": "Is Iran’s influence in the Middle East waning?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss"
+          "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
