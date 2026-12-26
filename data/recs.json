@@ -1,41 +1,26 @@
 {
-  "generated_at": "2026-12-26T17:11:54.089241Z",
+  "generated_at": "2026-12-26T21:14:30.776093Z",
   "recs": [
-    {
-      "symbol": "BRENT",
-      "acao": "comprar",
-      "score": 2.23,
-      "confianca": 63,
-      "razoes": [
-        {
-          "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss"
-        },
-        {
-          "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-          "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
-        },
-        {
-          "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
     {
       "symbol": "XLE",
       "acao": "comprar",
-      "score": 2.23,
-      "confianca": 63,
+      "score": 4.04,
+      "confianca": 95,
       "razoes": [
+        {
+          "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+        },
+        {
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+        },
         {
           "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss"
         },
         {
-          "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+          "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
           "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
         },
         {
@@ -50,15 +35,54 @@
     {
       "symbol": "LMT",
       "acao": "comprar",
-      "score": 2.23,
-      "confianca": 63,
+      "score": 4.04,
+      "confianca": 95,
       "razoes": [
+        {
+          "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+        },
+        {
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+        },
         {
           "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss"
         },
         {
-          "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+          "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+          "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
+        },
+        {
+          "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "BRENT",
+      "acao": "comprar",
+      "score": 4.04,
+      "confianca": 95,
+      "razoes": [
+        {
+          "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+        },
+        {
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+        },
+        {
+          "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss"
+        },
+        {
+          "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
           "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
         },
         {
