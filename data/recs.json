@@ -1,31 +1,139 @@
 {
-  "generated_at": "2026-12-28T00:26:26.417265Z",
+  "generated_at": "2026-12-28T10:39:31.415024Z",
   "recs": [
     {
-      "symbol": "XLE",
-      "acao": "comprar",
-      "score": 4.54,
-      "confianca": 95,
+      "symbol": "LMT",
+      "acao": "observar",
+      "score": 0.98,
+      "confianca": 27,
       "razoes": [
         {
-          "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss"
+          "title": "Israeli air strike interrupts live report in eastern Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss"
         },
         {
-          "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss"
-        },
+          "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "IWM",
+      "acao": "observar",
+      "score": 0.98,
+      "confianca": 27,
+      "razoes": [
         {
-          "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-          "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
-        },
+          "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "QQQ",
+      "acao": "observar",
+      "score": 0.98,
+      "confianca": 27,
+      "razoes": [
         {
-          "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-          "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss"
-        },
+          "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "SPY",
+      "acao": "observar",
+      "score": 0.98,
+      "confianca": 27,
+      "razoes": [
         {
-          "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-          "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss"
+          "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "EUROSTOXX50",
+      "acao": "observar",
+      "score": 0.98,
+      "confianca": 27,
+      "razoes": [
+        {
+          "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "TSM",
+      "acao": "observar",
+      "score": 0.74,
+      "confianca": 21,
+      "razoes": [
+        {
+          "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "NVDA",
+      "acao": "observar",
+      "score": 0.74,
+      "confianca": 21,
+      "razoes": [
+        {
+          "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "ASML.AS",
+      "acao": "observar",
+      "score": 0.74,
+      "confianca": 21,
+      "razoes": [
+        {
+          "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "XLE",
+      "acao": "observar",
+      "score": 0.24,
+      "confianca": 6,
+      "razoes": [
+        {
+          "title": "Israeli air strike interrupts live report in eastern Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -34,60 +142,13 @@
     },
     {
       "symbol": "BRENT",
-      "acao": "comprar",
-      "score": 4.54,
-      "confianca": 95,
+      "acao": "observar",
+      "score": 0.24,
+      "confianca": 6,
       "razoes": [
         {
-          "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss"
-        },
-        {
-          "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss"
-        },
-        {
-          "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-          "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
-        },
-        {
-          "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-          "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss"
-        },
-        {
-          "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-          "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "LMT",
-      "acao": "comprar",
-      "score": 3.21,
-      "confianca": 91,
-      "razoes": [
-        {
-          "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss"
-        },
-        {
-          "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss"
-        },
-        {
-          "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-          "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
-        },
-        {
-          "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-          "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss"
-        },
-        {
-          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
+          "title": "Israeli air strike interrupts live report in eastern Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
