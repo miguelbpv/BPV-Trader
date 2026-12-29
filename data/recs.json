@@ -1,38 +1,27 @@
 {
-  "generated_at": "2026-12-28T21:50:52.025063Z",
+  "generated_at": "2026-12-29T05:22:58.598995Z",
   "recs": [
     {
-      "symbol": "XLE",
-      "acao": "observar",
-      "score": 1.48,
-      "confianca": 42,
-      "razoes": [
-        {
-          "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
-          "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss"
-        },
-        {
-          "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
       "symbol": "LMT",
-      "acao": "observar",
-      "score": 1.48,
-      "confianca": 42,
+      "acao": "comprar",
+      "score": 2.94,
+      "confianca": 84,
       "razoes": [
+        {
+          "title": "Morocco’s Israel ties face public opposition over Gaza war",
+          "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
+        },
+        {
+          "title": "British couple imprisoned in Iran plead for international help",
+          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
+        },
+        {
+          "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
+        },
         {
           "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
           "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss"
-        },
-        {
-          "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -41,17 +30,52 @@
     },
     {
       "symbol": "BRENT",
-      "acao": "observar",
-      "score": 1.48,
-      "confianca": 42,
+      "acao": "comprar",
+      "score": 2.94,
+      "confianca": 84,
       "razoes": [
+        {
+          "title": "Morocco’s Israel ties face public opposition over Gaza war",
+          "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
+        },
+        {
+          "title": "British couple imprisoned in Iran plead for international help",
+          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
+        },
+        {
+          "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
+        },
         {
           "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
           "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "XLE",
+      "acao": "comprar",
+      "score": 2.94,
+      "confianca": 84,
+      "razoes": [
+        {
+          "title": "Morocco’s Israel ties face public opposition over Gaza war",
+          "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
         },
         {
-          "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss"
+          "title": "British couple imprisoned in Iran plead for international help",
+          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
+        },
+        {
+          "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
+        },
+        {
+          "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+          "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
