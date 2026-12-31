@@ -1,19 +1,54 @@
 {
-  "generated_at": "2026-12-31T09:59:23.752057Z",
+  "generated_at": "2026-12-31T19:16:33.610422Z",
   "recs": [
     {
-      "symbol": "BRENT",
-      "acao": "observar",
-      "score": 1.84,
-      "confianca": 52,
+      "symbol": "LMT",
+      "acao": "comprar",
+      "score": 2.71,
+      "confianca": 77,
       "razoes": [
         {
-          "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
+          "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+          "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss"
         },
         {
-          "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-          "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss"
+          "title": "Palestinian-American detained by Israel on hunger strike, says family",
+          "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss"
+        },
+        {
+          "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+          "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss"
+        },
+        {
+          "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "BRENT",
+      "acao": "comprar",
+      "score": 2.71,
+      "confianca": 77,
+      "razoes": [
+        {
+          "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+          "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss"
+        },
+        {
+          "title": "Palestinian-American detained by Israel on hunger strike, says family",
+          "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss"
+        },
+        {
+          "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+          "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss"
+        },
+        {
+          "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -22,36 +57,25 @@
     },
     {
       "symbol": "XLE",
-      "acao": "observar",
-      "score": 1.84,
-      "confianca": 52,
+      "acao": "comprar",
+      "score": 2.71,
+      "confianca": 77,
       "razoes": [
         {
-          "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
+          "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+          "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss"
         },
         {
-          "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-          "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
-      "symbol": "LMT",
-      "acao": "observar",
-      "score": 1.84,
-      "confianca": 52,
-      "razoes": [
-        {
-          "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
+          "title": "Palestinian-American detained by Israel on hunger strike, says family",
+          "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss"
         },
         {
-          "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-          "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss"
+          "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+          "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss"
+        },
+        {
+          "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
