@@ -1,62 +1,19 @@
 {
-  "generated_at": "2026-12-31T01:30:51.044998Z",
+  "generated_at": "2026-12-31T09:59:23.752057Z",
   "recs": [
     {
-      "symbol": "LMT",
-      "acao": "comprar",
-      "score": 4.94,
-      "confianca": 95,
-      "razoes": [
-        {
-          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
-        },
-        {
-          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
-        },
-        {
-          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
-        },
-        {
-          "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-          "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss"
-        },
-        {
-          "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-          "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss"
-        }
-      ],
-      "chg1d": 0.0,
-      "chg5d": 0.0,
-      "chg1m": 0.0
-    },
-    {
       "symbol": "BRENT",
-      "acao": "comprar",
-      "score": 4.94,
-      "confianca": 95,
+      "acao": "observar",
+      "score": 1.84,
+      "confianca": 52,
       "razoes": [
         {
-          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
+          "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
         },
         {
-          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
-        },
-        {
-          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
-        },
-        {
-          "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-          "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss"
-        },
-        {
-          "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-          "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss"
+          "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+          "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
@@ -65,29 +22,36 @@
     },
     {
       "symbol": "XLE",
-      "acao": "comprar",
-      "score": 4.94,
-      "confianca": 95,
+      "acao": "observar",
+      "score": 1.84,
+      "confianca": 52,
       "razoes": [
         {
-          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
+          "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
         },
         {
-          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
+          "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+          "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss"
+        }
+      ],
+      "chg1d": 0.0,
+      "chg5d": 0.0,
+      "chg1m": 0.0
+    },
+    {
+      "symbol": "LMT",
+      "acao": "observar",
+      "score": 1.84,
+      "confianca": 52,
+      "razoes": [
+        {
+          "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
         },
         {
-          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
-        },
-        {
-          "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-          "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss"
-        },
-        {
-          "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-          "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss"
+          "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+          "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss"
         }
       ],
       "chg1d": 0.0,
